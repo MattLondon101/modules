@@ -1,0 +1,39 @@
+// ctrl k + ctrl 0
+instances = {
+    "e2-micro": {
+        "vCPUs": 1,
+        "Memory (GiB)": 1,
+        "Use Case": "Low-traffic web applications, small databases, development environments.",
+        "Cost": "Lowest cost, often in the free tier."
+    },
+    "e2-small": {
+        "vCPUs": 2,
+        "Memory (GiB)": 2,
+        "Use Case": "Small web servers, lightweight applications, development environments.",
+        "Cost": "Lower cost than n1-standard-4."
+    },
+    "e2-medium": {
+        "vCPUs": 2,
+        "Memory (GiB)": 4,
+        "Use Case": "Small to medium-sized applications, workloads needing more resources.",
+        "Cost": "Cost-effective option, lower than n1-standard-4."
+    },
+    "n1-standard-2": {
+        "vCPUs": 2,
+        "Memory (GiB)": 7.5,
+        "Use Case": "Moderate workloads, small databases, web applications.",
+        "Cost": "Higher than e2-medium, lower than n1-standard-4."
+    },
+    "n1-standard-3": {
+        "vCPUs": 3,
+        "Memory (GiB)": 9,
+        "Use Case": "Applications requiring more resources than n1-standard-2.",
+        "Cost": "Falls between n1-standard-2 and n1-standard-4."
+    },
+    "n1-standard-4": {
+        "vCPUs": 4,
+        "Memory (GiB)": 15,
+        "Use Case": "Moderate workloads, production environments requiring consistent performance.",
+        "Cost": "Higher cost than all listed instances."
+    }
+}

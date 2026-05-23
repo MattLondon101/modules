@@ -1,0 +1,49 @@
+{
+    "editor.acceptSuggestionOnCommitCharacter": false,
+    "editor.suggestOnTriggerCharacters": false,
+    "editor.parameterHints.enabled": false,
+    "editor.suggest.snippetsPreventQuickSuggestions": false,
+    "editor.hover.enabled": false,
+    "editor.quickSuggestions": {
+        "comments": "off",
+        "strings": "off",
+        "other": "off"
+    },
+    "editor.quickSuggestionsDelay": 0,
+    "editor.snippetSuggestions": false,
+    "editor.wordBasedSuggestions": "off",
+    "editor.suggest.shformat on saveowWords": false,
+    "editor.acceptSuggestionOnCommitCharacter": false,
+    "window.zoomLevel": 0.9,
+    "editor.wordWrap": "on",
+    "workbench.colorCustomizations": {
+        "editorError.foreground": "#00000000",
+        "editorWarning.foreground": "#00000000",
+        "editorInfo.foreground": "#00000000"
+    },
+    "explorer.confirmDragAndDrop": false,
+    "explorer.confirmDelete": false,
+    "gitlens.codeLens.enabled": false,
+    "gitlens.blame.line.enabled": false,
+    "gitlens.currentLine.enabled": false,
+    "gitlens.codeLens.authors.enabled": false,
+    "gitlens.codeLens.recentChange.enabled": false,
+    "[python]": {
+        "editor.formatOnType": false,
+        "editor.insertSpaces": true,
+        "editor.tabSize": 4
+    },
+    "terminal.integrated.enableMultiLinePasteWarning": false,
+    "workbench.colorTheme": "Visual Studio Dark",
+    "python.formatting.provider": "black",
+    "editor.formatOnSave": true,
+    "files.autoSave": "afterDelay",
+    "python.terminal.activateEnvironment": false,
+    "extensions.ignoreRecommendations": true,
+    "editor.largeFileOptimizations": false,
+    "jupyter.widgetScriptSources": [
+        "jsdelivr.com",
+        "unpkg.com"
+    ],
+    "editor.minimap.enabled": false,
+}

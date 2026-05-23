@@ -1,0 +1,249 @@
+{
+    "med_clinic_metadata_types": {
+        "Patient and Clinical Data": [
+            "Patient Records",
+            "Encounter Data",
+            "Lab Results",
+            "Medication Records"
+        ],
+        "Clinical Operations": [
+            "Appointment Schedules",
+            "Provider Schedules",
+            "Resource Utilization",
+            "Care Pathways"
+        ],
+        "Staff Information": [
+            "Employee Records",
+            "Training and Certification",
+            "Clinical Privileges"
+        ],
+        "Research and Innovation": [
+            "Clinical Trial Metadata",
+            "Research Projects",
+            "Publication Records",
+            "Grant Information"
+        ],
+        "Administrative and Financial Data": [
+            "Billing and Coding",
+            "Insurance Information",
+            "Operational Metrics",
+            "Resource Management"
+        ],
+        "Quality and Compliance": [
+            "Audit Logs",
+            "Compliance Reports",
+            "Incident Reports"
+        ],
+        "Technological Infrastructure": [
+            "System Logs",
+            "Application Metadata",
+            "Data Integration Points"
+        ],
+        "Patient Experience and Outcomes": [
+            "Patient Satisfaction Scores",
+            "Outcome Metrics",
+            "Referral Data"
+        ],
+        "Education and Training": [
+            "Residency and Fellowship Programs",
+            "Continuing Medical Education (CME)",
+            "Simulation and Training Data"
+        ],
+        "Interdepartmental Communication": [
+            "Communication Logs",
+            "Collaboration Projects"
+        ]
+    },
+    "open_source_med_clinic_databases": {
+        "ClinicalTrials.gov": {
+            "description": "A comprehensive database of publicly and privately funded clinical studies conducted around the world. You can find metadata about trials, including objectives, locations, status, and results.",
+            "website": "https://clinicaltrials.gov"
+        },
+        "HealthData.gov": {
+            "description": "A U.S. government initiative that provides access to various datasets related to healthcare, including hospital data, patient safety indicators, and health outcomes.",
+            "website": "https://healthdata.gov"
+        },
+        "Centers for Medicare & Medicaid Services (CMS)": {
+            "description": "Provides a variety of datasets, including hospital cost reports, quality measures, and patient satisfaction surveys. These datasets can include metadata about healthcare facilities.",
+            "website": "https://data.cms.gov"
+        },
+        "World Health Organization (WHO)": {
+            "description": "Offers access to a range of health data, statistics, and information about healthcare facilities and services globally.",
+            "website": "https://www.who.int/data"
+        },
+        "National Institutes of Health (NIH)": {
+            "description": "Provides access to datasets related to health research, including those from NIH-funded studies, which often include clinical trial metadata.",
+            "website": "https://data.nih.gov"
+        },
+        "PubMed Central (PMC)": {
+            "description": "A free digital archive of biomedical and life sciences journal literature, where you can find research articles that may contain metadata related to clinical trials and healthcare studies.",
+            "website": "https://www.ncbi.nlm.nih.gov/pmc/"
+        },
+        "OpenFDA": {
+            "description": "A platform that provides access to various datasets related to FDA-regulated products, including drugs, devices, and food. It includes reports on adverse events, recalls, and other healthcare-related information.",
+            "website": "https://open.fda.gov"
+        },
+        "Kaggle Datasets": {
+            "description": "Kaggle hosts a variety of open datasets related to healthcare, including hospital data, patient surveys, and clinical trials. Users can search for specific types of healthcare data.",
+            "website": "https://www.kaggle.com/datasets"
+        },
+        "Healthcare Cost and Utilization Project (HCUP)": {
+            "description": "HCUP provides data on hospital care and inpatient stays, including metadata on patient demographics, hospital characteristics, and outcomes.",
+            "website": "https://www.hcup-us.ahrq.gov"
+        },
+        "OpenStreetMap (OSM)": {
+            "description": "While not specifically a healthcare database, OSM contains geographic data, including the locations of healthcare facilities, which can be useful for spatial analysis.",
+            "website": "https://www.openstreetmap.org"
+        }
+    },
+    "mayo_clinic_clinical_trials": {
+        "Diseases and conditions": [
+            "Abdominal aortic aneurysm",
+            "Absence seizure",
+            "Achalasia",
+            "Achilles tendinitis",
+            "Achilles tendon rupture",
+            "ACL injury",
+            "Acne",
+            "Acoustic neuroma",
+            "Acromegaly",
+            "Acute coronary syndrome",
+            "Acute kidney injury",
+            "Acute liver failure",
+            "Acute lymphocytic leukemia",
+            "Acute myelogenous leukemia",
+            "Acute pain",
+            "Acute respiratory failure",
+            "Acute sinusitis",
+            "Addison's disease",
+            "Adenoid cystic carcinoma",
+            "Adenomyosis",
+            "Adnexal tumors",
+            "Adolescent idiopathic scoliosis",
+            "Adrenal cancer",
+            "Age spots (liver spots)",
+            "Albinism",
+            "Alcohol use disorder",
+            "Alcoholic hepatitis",
+            "Alcoholic liver disease",
+            "Allergies",
+            "Alpha-1-antitrypsin deficiency",
+            "Alzheimer's disease",
+            "Amenorrhea",
+            "Amnesia",
+            "Ampullary cancer",
+            "Amyloidosis",
+            "Amyotrophic lateral sclerosis (ALS)",
+            "Anal cancer",
+            "Anal fistula",
+            "Anal squamous cell cancer",
+            "Anaphylaxis",
+            "Anaplastic thyroid cancer",
+            "Anemia",
+            "Aneurysms",
+            "Angelman syndrome",
+            "Angina",
+            "Angiosarcoma",
+            "Ankle arthritis",
+            "Ankylosing spondylitis",
+            "Anorexia nervosa",
+            "Anterior vaginal prolapse (cystocele)",
+            "Antiphospholipid syndrome",
+            "Anxiety disorders",
+            "Aortic aneurysm",
+            "Aortic dissection",
+            "Aortic valve disease",
+            "Aortic valve regurgitation",
+            "Aortic valve stenosis",
+            "Aphasia",
+            "Aplastic anemia",
+            "Appendix cancer",
+            "ARDS",
+            "Arterial aneurysm",
+            "Arteriosclerosis / atherosclerosis",
+            "Arteriovenous fistula",
+            "Arteriovenous malformation",
+            "Arthritis",
+            "Arthropathy",
+            "Articular cartilage injury",
+            "Aspergillosis",
+            "Aspirin-exacerbated respiratory disease (Samter's triad)",
+            "Asthma",
+            "Asthma attack",
+            "Astigmatism",
+            "Astrocytoma",
+            "Ataxia",
+            "Atopic dermatitis (eczema)",
+            "Atrial fibrillation",
+            "Atrial flutter",
+            "Atrial septal defect (ASD)",
+            "Atrial tachycardia",
+            "Attention-deficit/hyperactivity disorder (ADHD) in children",
+            "Attenuated Familial Adenomatous Polyposis (AFAP)",
+            "Atypical hyperplasia of the breast",
+            "Autism spectrum disorder",
+            "Autoimmune diseases",
+            "Autoimmune encephalitis",
+            "Autoimmune enteropathy",
+            "Autoimmune hemolytic anemias",
+            "Autoimmune hepatitis",
+            "Autoimmune pancreatitis",
+            "Autoimmune thrombocytopenia",
+            "Autonomic dysreflexia",
+            "Autonomic failure",
+            "Autonomic neuropathy",
+            "Avascular necrosis (osteonecrosis)",
+            "Avulsion injury"
+        ],
+        "Procedures": [
+            "A1C test",
+            "Abdominal endovascular aneurysm repair (EVAR)",
+            "Abdominal hysterectomy",
+            "Abdominal ultrasound",
+            "Abdominal wall reconstruction",
+            "Ablation therapy",
+            "Acetabular osteotomy",
+            "ACL reconstruction",
+            "Acoustic neuroma surgery",
+            "Actigraphy",
+            "Active surveillance for prostate cancer",
+            "Acupuncture",
+            "Airway management",
+            "Allergy skin tests",
+            "Allogeneic stem cell transplant",
+            "Ambulatory blood pressure monitoring",
+            "Amniocentesis",
+            "Amputation",
+            "Amputation wrapping",
+            "Aneurysm surgery",
+            "Angioplasty",
+            "Ankle reconstruction",
+            "Ankle surgery",
+            "Anorectal function testing",
+            "Anorectal surgery",
+            "Antepartum care",
+            "Antibiotic therapies",
+            "Aortic aneurysm repair",
+            "Aortic root surgery",
+            "Aortic valve repair and aortic valve replacement",
+            "Apheresis",
+            "Argon plasma coagulation",
+            "Arm lift",
+            "Arterial bypass",
+            "Arterial pulse wave tonometry",
+            "Arterial ultrasound",
+            "Arteriovenous malformation surgery",
+            "Arthrocentesis",
+            "Arthrogram",
+            "Arthroplasty",
+            "Arthroscopy",
+            "Artificial urinary sphincter",
+            "Assisted reproductive technology",
+            "Atrial fibrillation ablation",
+            "Autologous chondrocyte implantation (ACI)",
+            "Autologous stem cell transplant",
+            "Awake brain surgery",
+            "Axillary (armpit) lymph node dissection"
+        ]
+    }
+}

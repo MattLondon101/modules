@@ -1,0 +1,9 @@
+
+
+
+code --disable-extensions
+
+watch -n 1 nvidia-smi
+
+
+

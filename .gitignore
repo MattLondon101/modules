@@ -1,0 +1,14 @@
+**/logs/**
+**/data/**
+**/models/**
+**/tmp/**
+**/keys/**
+*.pem
+*.key
+*.json.key
+**/__pycache__/**
+*.pyc
+.ipynb_checkpoints
+*.swp
+.DS_Store
+

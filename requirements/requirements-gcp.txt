@@ -1,0 +1,23 @@
+google-cloud-resource-manager
+google-auth 
+google-api-python-client
+google-cloud-iam
+google-cloud-bigquery
+google-cloud-bigquery-storage
+db-dtypes
+google-cloud-storage
+gcsfs
+google-cloud-compute
+# google-cloud-healthcare
+datasets
+pandas 
+transformers 
+# torch 
+flask 
+scikit-learn
+jupyter
+ipykernel
+requests
+beautifulsoup4
+selenium
+webdriver-manager
