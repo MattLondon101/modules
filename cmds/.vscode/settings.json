@@ -1,0 +1,11 @@
+{
+  "python.analysis.typeCheckingMode": "off",
+  "python.analysis.enabled": false,
+  "python.analysis.diagnosticSeverityOverrides": {
+    "reportUndefinedVariable": "none"
+  },
+  "cSpell.enabled": false,
+  "notebook.cellEditorOptions": {
+    "renderValidationDecorations": "off"
+  }
+}
