@@ -13,8 +13,8 @@ from pathlib import Path
 
 
 # ------------------------------ configuration -----------------------------
-REPOSITORY_PATH = Path("/absolute/path/to/repository")
-OUTPUT_PATH = Path("repository-tree-and-contents.txt")
+REPOSITORY_PATH = Path("/home/mtx/repos/c-projects/z-misc/extensions/vscode/csv-viewer")
+OUTPUT_PATH = Path("/home/mtx/repos/c-projects/z-misc/extensions/vscode/csv-viewer/.logs/repository-tree-and-contents.txt")
 
 # Relative file paths whose contents should not be written. They remain in the
 # tree listing so the export still shows that the files exist.
